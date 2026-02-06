@@ -1,0 +1,24 @@
+class College {
+    void collegeName() {
+        System.out.println("ABC College");
+    }
+}
+
+class Department extends College {
+    void deptName() {
+        System.out.println("Computer Science");
+    }
+}
+
+class Student extends Department {
+    void studentName() {
+        System.out.println("Student: Anu");
+    }
+
+    public static void main(String[] args) {
+        Student s = new Student();
+        s.collegeName();
+        s.deptName();
+        s.studentName();
+    }
+}
